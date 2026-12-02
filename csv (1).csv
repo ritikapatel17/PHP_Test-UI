@@ -1,0 +1,11 @@
+ID,Dish_name,Category,Food_type,Price,Available_date,description
+1,Pizaa,Fast-Food,Vegetarian,120.00,2026-12-15,Food
+2,Pav-Bhaji,Food,Vegetarian,50.00,2026-11-10,Food
+3,Roti,Food,Vegetarian,10.00,2026-08-05,Food
+4,Dal,Food,Vegetarian,300.00,2026-06-18,Food
+5,"Rajma Chawal",Food,Vegetarian,450.00,2026-01-13,Food
+6,Roti,Food,Vegetarian,450.00,2026-01-01,Food
+7,Chawal,Food,Vegetarian,650.00,2025-10-09,Food
+8,Pizaa,Food,Vegetarian,300.00,2025-10-09,Food
+9,Roti,Food,Vegetarian,300.00,2025-10-09,Food
+10,Pi,Food,Vegetarian,300.00,2025-10-09,Food
